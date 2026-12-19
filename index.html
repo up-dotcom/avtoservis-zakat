@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- ДЕМО: убрать noindex, когда данные станут настоящими -->
+  <meta name="robots" content="noindex">
+  <title>Автосервис в Адлере: ремонт за ночь и цены - «Побережье»</title>
+  <meta name="description" content="Сдайте машину в Адлере до 21:00: вечером смета, работы «за ночь» готовы к 8:00, если запчасти есть на складе. Цены на 12 работ, запись онлайн.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Починим за ночь - автосервис «Побережье», Адлер">
+  <meta property="og:description" content="Автосервис «Побережье», Адлер. Цены на работу и условия ночной смены - на одной странице.">
+  <meta property="og:image" content="media/og.jpg">
+  <meta name="theme-color" content="#1C0D30">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-13 -10 120 120'%3E%3Crect x='-13' y='-10' width='120' height='120' rx='22' fill='%231C0D30'/%3E%3Ccircle cx='47' cy='66' r='21' fill='%23FFA04D'/%3E%3Cpath fill='%23FFE3CC' d='M0 0H94V100H70V21H24V100H0Z'/%3E%3C/svg%3E">
+  <link rel="preload" href="media/fonts/commissioner-cyr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="media/f1.webp" media="(min-width: 1024px), (min-width: 768px) and (orientation: landscape)" fetchpriority="high">
+  <link rel="preload" as="image" href="media/f2.webp" media="(max-width: 767px), (max-width: 1023px) and (orientation: portrait)" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');setTimeout(function(){window.__ok||document.documentElement.classList.remove('js')},3000)</script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <p class="demo">Демо-сайт: сервис выдуман, заявки никуда не уходят</p>
+
+  <header class="top">
+    <div class="wrap top__in">
+      <a class="logo" href="#top" aria-label="Побережье, автосервис в Адлере. Наверх"><svg class="mark" viewBox="0 0 94 100" aria-hidden="true"><circle cx="47" cy="66" r="21" fill="#FFA04D"/><path fill="currentColor" d="M0 0H94V100H70V21H24V100H0Z"/></svg><span><b>Побережье</b><small>автосервис в Адлере</small></span></a>
+      <nav class="nav" id="nav" aria-label="Разделы"><a href="#tseny">Цены</a><a href="#noch">Как работаем</a><a href="#otzyvy">Отзывы</a><a href="#voprosy">Вопросы</a><a href="#kontakty">Контакты</a></nav>
+      <span class="top__tel"><a class="tel" data-phone href="tel:+79000000000">+7 (900) 000-00-00</a></span>
+      <a class="btn btn--s top__btn" href="#zapis">Записаться</a>
+      <a class="call" data-phone-link href="tel:+79000000000" aria-label="Позвонить"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2.8l3 .4 1.5 4.6-2 1.9a13 13 0 0 0 5.2 5.2l1.9-2 4.6 1.5.4 3c.1 1.4-1 2.6-2.4 2.6C10.700 20 4 13.300 4 5.200c0-1.400 1.200-2.500 2.600-2.400z"/></svg></a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Меню</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. ПЕРВЫЙ ЭКРАН -->
+    <section class="hero" id="hero">
+      <div class="stage">
+        <div class="sunset" aria-hidden="true">
+          <picture class="sunset__far"><source media="(max-width: 767px), (max-width: 1023px) and (orientation: portrait)" srcset="media/f2.webp"><img src="media/f1.webp" width="1920" height="1072" alt="" fetchpriority="high"></picture>
+          <picture class="sunset__near"><source media="(max-width: 767px), (max-width: 1023px) and (orientation: portrait)" srcset="media/f2.webp"><img src="media/f1.webp" width="1920" height="1072" alt=""></picture>
+          <div class="lights"><i class="lamp lamp--l"></i><i class="lamp lamp--r"></i><i class="lamp__refl"></i><i class="neon neon--a"></i><i class="neon neon--b"></i><i class="glint"></i></div>
+        </div>
+        <div class="shade" aria-hidden="true"></div>
+        <div class="garage" aria-hidden="true"><img src="media/f3.webp" width="1920" height="1072" alt="" fetchpriority="low"><i class="shutter"></i></div>
+        <h1 class="word"><span class="sr">Починим за ночь</span><span aria-hidden="true"><svg class="gate" viewBox="0 0 94 100"><path d="M0 0H94V100H70V21H24V100H0Z"/></svg><span class="rest">очиним<br>за ночь</span></span></h1>
+        <div class="copy">
+          <p class="lead">Автосервис в Адлере. Сдайте машину на закате - утром поедете, если работа с отметкой «за ночь» и запчасти есть.</p>
+          <div class="copy__row"><a class="btn" href="#zapis">Записаться на диагностику</a><span class="copy__tel"><a class="tel" data-phone href="tel:+79000000000">+7 (900) 000-00-00</a></span></div>
+          <p class="status" data-status><i></i><span>Принимаем каждый день до 21:00</span></p>
+        </div>
+        <aside class="hud" aria-label="Сегодня в Адлере">
+          <p class="hud__t">Сегодня в Адлере</p>
+          <dl><div><dt>Сейчас</dt><dd data-now>18:30</dd></div><div class="big"><dt>Приём на ночь</dt><dd>до 21:00</dd></div><div><dt>Закат</dt><dd data-sunset>16:50</dd></div><div><dt>Выдача машин</dt><dd>с 8:00</dd></div></dl>
+          <svg class="hud__arc" viewBox="0 0 220 70" aria-hidden="true"><path d="M10 62A100 52 0 0 1 210 62"/><circle data-sun cx="10" cy="62" r="8"/></svg>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ФАКТЫ -->
+    <section class="facts" aria-label="Коротко об условиях">
+      <div class="wrap facts__in">
+        <div class="rv"><b>Ночью цена как днём</b><span>Доплаты за смену нет</span></div>
+        <div class="rv"><b>Смета до ремонта</b><span>Начинаем после вашего «да»</span></div>
+        <div class="rv"><b><span data-count="12">12</span> месяцев или <span data-count="20000">20 000</span> км</b><span>Гарантия на работу, смотря что раньше</span></div>
+      </div>
+    </section>
+
+    <!-- 2. ЧТО С МАШИНОЙ -->
+    <section class="scene scene--garage" id="simptomy">
+      <div class="scene__bg n" aria-hidden="true"><div class="frame"><img class="far" src="media/f3.webp" width="1920" height="1072" alt="" loading="lazy" decoding="async"><i class="sweep"></i></div></div>
+      <div class="wrap">
+        <h2 class="rv">Стучит, греется, не заводится</h2>
+        <p class="lead rv">Выберите, что происходит. Ответим, можно ли ехать, и назовём цену проверки. Звёзды - срочность: три значит, что ехать нельзя.</p>
+        <div class="sym">
+          <div class="sym__list" role="tablist" aria-label="Что с машиной" aria-orientation="vertical">
+            <button class="sym__b" role="tab" id="sb0" aria-controls="sp0" aria-selected="true" type="button"><span>Стучит подвеска</span><span class="stars s2" role="img" aria-label="Срочность 2 из 3"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg></span></button>
+            <button class="sym__b" role="tab" id="sb1" aria-controls="sp1" aria-selected="false" tabindex="-1" type="button"><span>Скрипят тормоза</span><span class="stars s2" role="img" aria-label="Срочность 2 из 3"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg></span></button>
+            <button class="sym__b" role="tab" id="sb2" aria-controls="sp2" aria-selected="false" tabindex="-1" type="button"><span>Не холодит кондиционер</span><span class="stars s1" role="img" aria-label="Срочность 1 из 3"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg></span></button>
+            <button class="sym__b" role="tab" id="sb3" aria-controls="sp3" aria-selected="false" tabindex="-1" type="button"><span>Горит «чек»</span><span class="stars s2" role="img" aria-label="Срочность 2 из 3"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg></span></button>
+            <button class="sym__b" role="tab" id="sb4" aria-controls="sp4" aria-selected="false" tabindex="-1" type="button"><span>Греется мотор</span><span class="stars s3" role="img" aria-label="Срочность 3 из 3"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg></span></button>
+            <button class="sym__b" role="tab" id="sb5" aria-controls="sp5" aria-selected="false" tabindex="-1" type="button"><span>Не заводится</span><span class="stars s3" role="img" aria-label="Срочность 3 из 3"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg></span></button>
+          </div>
+          <div class="sym__out panel">
+            <div class="sym__p on" role="tabpanel" id="sp0" aria-labelledby="sb0" data-level="2">
+              <p class="sym__u"><span class="stars s2" role="img" aria-label="Срочность 2 из 3"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg></span><b>Ехать осторожно, приезжайте сегодня</b></p>
+              <dl><dt>Можно ли ехать</dt><dd>Медленно и недалеко, до сервиса.</dd><dt>Что проверим</dt><dd>Шаровые, стойки, рычаги и крепления колёс на подъёмнике.</dd><dt>Проверка</dt><dd class="price">30 мин, от 900 ₽</dd><dt>Не ехать, если</dt><dd>машину тянет в сторону или колесо стоит криво.</dd></dl>
+              <div class="row"><a class="btn" data-symptom="Стучит подвеска" data-level="2" data-add="podveska" href="#zapis">Записаться на диагностику</a></div>
+            </div>
+            <div class="sym__p" role="tabpanel" id="sp1" aria-labelledby="sb1" data-level="2">
+              <p class="sym__u"><span class="stars s2" role="img" aria-label="Срочность 2 из 3"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg></span><b>Ехать осторожно, приезжайте сегодня</b></p>
+              <dl><dt>Можно ли ехать</dt><dd>Если педаль твёрдая и тормозит как обычно - осторожно до сервиса. В горы пока не надо.</dd><dt>Что проверим</dt><dd>Толщину колодок и дисков, суппорты, тормозную жидкость.</dd><dt>Проверка</dt><dd class="price">30 мин, от 900 ₽</dd><dt>Не ехать, если</dt><dd>слышен скрежет металла, педаль мягкая или проваливается.</dd></dl>
+              <div class="row"><a class="btn" data-symptom="Скрипят тормоза" data-level="2" data-add="podveska" href="#zapis">Записаться на диагностику</a></div>
+            </div>
+            <div class="sym__p" role="tabpanel" id="sp2" aria-labelledby="sb2" data-level="1">
+              <p class="sym__u"><span class="stars s1" role="img" aria-label="Срочность 1 из 3"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg></span><b>Можно ехать, запишитесь на неделе</b></p>
+              <dl><dt>Можно ли ехать</dt><dd>Да. Если на панели растёт температура мотора, смотрите «Греется мотор».</dd><dt>Что проверим</dt><dd>Давление в системе, утечку, компрессор, вентилятор.</dd><dt>Проверка</dt><dd class="price">заправка с поиском утечки, 1 ч, от 2 900 ₽</dd></dl>
+              <div class="row"><a class="btn" data-symptom="Не холодит кондиционер" data-level="1" data-add="kond" href="#zapis">Записаться на диагностику</a></div>
+            </div>
+            <div class="sym__p" role="tabpanel" id="sp3" aria-labelledby="sb3" data-level="2">
+              <p class="sym__u"><span class="stars s2" role="img" aria-label="Срочность 2 из 3"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg></span><b>Ехать осторожно, приезжайте сегодня</b></p>
+              <dl><dt>Можно ли ехать</dt><dd>Если лампа горит ровно и мотор работает как обычно - спокойно до сервиса.</dd><dt>Что проверим</dt><dd>Считаем ошибки, найдём причину и скажем, что чинить сейчас.</dd><dt>Проверка</dt><dd class="price">40 мин, от 1 500 ₽</dd><dt>Не ехать, если</dt><dd>«чек» мигает, мотор трясёт или горит красная лампа.</dd></dl>
+              <div class="row"><a class="btn" data-symptom="Горит «чек»" data-level="2" data-add="diag" href="#zapis">Записаться на диагностику</a></div>
+            </div>
+            <div class="sym__p" role="tabpanel" id="sp4" aria-labelledby="sb4" data-level="3">
+              <p class="sym__u"><span class="stars s3" role="img" aria-label="Срочность 3 из 3"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg></span><b>Не ехать, звоните</b></p>
+              <dl><dt>Можно ли ехать</dt><dd>Нет. Остановитесь в безопасном месте и заглушите мотор. Крышку радиатора не открывайте: там кипяток.</dd><dt>Что проверим</dt><dd>Уровень и утечку антифриза, вентилятор, помпу, термостат, ошибки.</dd><dt>Проверка</dt><dd class="price">40 мин, от 1 500 ₽</dd></dl>
+              <p class="closed" hidden>Сейчас приём закрыт. Оставьте номер, перезвоним после 8:00. Если машина мешает движению, вызывайте эвакуатор.</p><div class="row"><a class="btn" data-phone-link data-day href="tel:+79000000000">Позвонить мастеру</a><a class="btn-2" data-symptom="Греется мотор" data-level="3" data-add="diag" data-night="Оставить номер" href="#zapis">Записаться на диагностику</a></div>
+            </div>
+            <div class="sym__p" role="tabpanel" id="sp5" aria-labelledby="sb5" data-level="3">
+              <p class="sym__u"><span class="stars s3" role="img" aria-label="Срочность 3 из 3"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7H5.8l1.6-7L2 9.3l7.1-.7z"/></svg></span><b>Не ехать, звоните</b></p>
+              <dl><dt>Можно ли ехать</dt><dd>Сначала позвоните. Подскажем, что посмотреть на месте и нужен ли эвакуатор.</dd><dt>Что проверим</dt><dd>Аккумулятор, стартер, подачу топлива, ошибки.</dd><dt>Проверка</dt><dd class="price">40 мин, от 1 500 ₽</dd></dl>
+              <p class="closed" hidden>Сейчас приём закрыт. Оставьте номер, перезвоним после 8:00. Если машина мешает движению, вызывайте эвакуатор.</p><div class="row"><a class="btn" data-phone-link data-day href="tel:+79000000000">Позвонить мастеру</a><a class="btn-2" data-symptom="Не заводится" data-level="3" data-add="diag" data-night="Оставить номер" href="#zapis">Записаться на диагностику</a></div>
+            </div>
+          </div>
+        </div>
+        <p class="note">Советы общие: машину мы не видели. Сомневаетесь - остановитесь и позвоните.</p>
+      </div>
+    </section>
+
+    <!-- 3. ЦЕНЫ -->
+    <section class="scene scene--price" id="tseny">
+      <div class="scene__bg n" aria-hidden="true"><div class="frame"><img class="far" src="media/f5.webp" width="1920" height="1072" alt="" loading="lazy" decoding="async"><i class="neon neon--c"></i><i class="neon neon--d"></i><i class="streak s1"></i><i class="streak s2"></i></div></div>
+      <i class="rain" aria-hidden="true"></i>
+      <div class="wrap">
+        <h2 class="rv">Отметьте работы и увидите сумму</h2>
+        <p class="lead rv">Список заданий для мастера. Цены за работу, без запчастей, для легковой машины среднего класса.</p>
+        <div class="price panel">
+          <div class="chips" role="group" aria-label="Показать работы"><button type="button" class="chip" data-filter="all" aria-pressed="true">Все</button><button type="button" class="chip" data-filter="hill" aria-pressed="false">Еду в горы</button><button type="button" class="chip" data-filter="heat" aria-pressed="false">Жара</button><button type="button" class="chip" data-filter="road" aria-pressed="false">Дальняя дорога</button><button type="button" class="chip" data-filter="night" aria-pressed="false">Можно за ночь</button></div>
+          <ul class="tasks">
+            <li data-tags="road night"><button class="task" type="button" aria-pressed="false" data-id="diag" data-min="40" data-price="1500"><span class="task__n"><b>Компьютерная диагностика</b><small>Считаем ошибки и скажем, какие чинить сейчас</small><em>за ночь</em></span><span class="task__t">40 мин</span><span class="task__p">от 1 500 ₽</span><span class="task__c" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="plus" d="M12 5v14M5 12h14"/><path class="ok" d="M5 12.500l4.500 4.500L19 7.500"/></svg></span></button></li>
+            <li data-tags="hill road night"><button class="task" type="button" aria-pressed="false" data-id="podveska" data-min="30" data-price="900"><span class="task__n"><b>Диагностика подвески и тормозов</b><small>Осмотр на подъёмнике, фото износа пришлём вам</small><em>за ночь</em></span><span class="task__t">30 мин</span><span class="task__p">от 900 ₽</span><span class="task__c" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="plus" d="M12 5v14M5 12h14"/><path class="ok" d="M5 12.500l4.500 4.500L19 7.500"/></svg></span></button></li>
+            <li data-tags="road night"><button class="task" type="button" aria-pressed="false" data-id="maslo" data-min="40" data-price="1000"><span class="task__n"><b>Замена масла и масляного фильтра</b><small>Новое масло, фильтр и сброс напоминания на панели</small><em>за ночь</em></span><span class="task__t">40 мин</span><span class="task__p">от 1 000 ₽</span><span class="task__c" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="plus" d="M12 5v14M5 12h14"/><path class="ok" d="M5 12.500l4.500 4.500L19 7.500"/></svg></span></button></li>
+            <li data-tags="heat night"><button class="task" type="button" aria-pressed="false" data-id="kond" data-min="60" data-price="2900"><span class="task__n"><b>Заправка кондиционера с поиском утечки</b><small>Сначала ищем утечку, потом заправляем. Фреон - в смете</small><em>за ночь</em></span><span class="task__t">1 ч</span><span class="task__p">от 2 900 ₽</span><span class="task__c" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="plus" d="M12 5v14M5 12h14"/><path class="ok" d="M5 12.500l4.500 4.500L19 7.500"/></svg></span></button></li>
+            <li data-tags="heat night"><button class="task" type="button" aria-pressed="false" data-id="kond-clean" data-min="60" data-price="2200"><span class="task__n"><b>Чистка кондиционера от запаха</b><small>Чистим испаритель и слив, откуда пахнет сыростью</small><em>за ночь</em></span><span class="task__t">1 ч</span><span class="task__p">от 2 200 ₽</span><span class="task__c" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="plus" d="M12 5v14M5 12h14"/><path class="ok" d="M5 12.500l4.500 4.500L19 7.500"/></svg></span></button></li>
+            <li data-tags="hill night"><button class="task" type="button" aria-pressed="false" data-id="kolodki" data-min="60" data-price="1800"><span class="task__n"><b>Передние тормозные колодки</b><small>Меняем пару, чистим направляющие, меряем диски</small><em>за ночь</em></span><span class="task__t">1 ч</span><span class="task__p">от 1 800 ₽</span><span class="task__c" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="plus" d="M12 5v14M5 12h14"/><path class="ok" d="M5 12.500l4.500 4.500L19 7.500"/></svg></span></button></li>
+            <li data-tags="hill night"><button class="task" type="button" aria-pressed="false" data-id="diski" data-min="120" data-price="3500"><span class="task__n"><b>Тормозные диски и колодки, одна ось</b><small>Колодки уже входят. Если диски стёрлись или бьёт руль</small><em>за ночь</em></span><span class="task__t">2 ч</span><span class="task__p">от 3 500 ₽</span><span class="task__c" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="plus" d="M12 5v14M5 12h14"/><path class="ok" d="M5 12.500l4.500 4.500L19 7.500"/></svg></span></button></li>
+            <li data-tags="hill night"><button class="task" type="button" aria-pressed="false" data-id="tzh" data-min="60" data-price="1500"><span class="task__n"><b>Тормозная жидкость с прокачкой</b><small>Старая жидкость может закипеть на долгом спуске</small><em>за ночь</em></span><span class="task__t">1 ч</span><span class="task__p">от 1 500 ₽</span><span class="task__c" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="plus" d="M12 5v14M5 12h14"/><path class="ok" d="M5 12.500l4.500 4.500L19 7.500"/></svg></span></button></li>
+            <li data-tags="hill road night"><button class="task" type="button" aria-pressed="false" data-id="amort" data-min="180" data-price="5500"><span class="task__n"><b>Передние амортизаторы, пара</b><small>Если качает после кочек. Потом нужен развал</small><em>за ночь</em></span><span class="task__t">3 ч</span><span class="task__p">от 5 500 ₽</span><span class="task__c" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="plus" d="M12 5v14M5 12h14"/><path class="ok" d="M5 12.500l4.500 4.500L19 7.500"/></svg></span></button></li>
+            <li data-tags="road night"><button class="task" type="button" aria-pressed="false" data-id="razval" data-min="60" data-price="2500"><span class="task__n"><b>Развал-схождение</b><small>Если руль стоит криво или резину ест с одной стороны</small><em>за ночь</em></span><span class="task__t">1 ч</span><span class="task__p">от 2 500 ₽</span><span class="task__c" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="plus" d="M12 5v14M5 12h14"/><path class="ok" d="M5 12.500l4.500 4.500L19 7.500"/></svg></span></button></li>
+            <li data-tags="road night"><button class="task" type="button" aria-pressed="false" data-id="grm" data-min="300" data-price="8500"><span class="task__n"><b>Ремень ГРМ с роликами</b><small>Помпу осмотрим заодно. Менять или нет, решаете вы</small><em>за ночь, если запчасти есть</em></span><span class="task__t">5 ч</span><span class="task__p">от 8 500 ₽</span><span class="task__c" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="plus" d="M12 5v14M5 12h14"/><path class="ok" d="M5 12.500l4.500 4.500L19 7.500"/></svg></span></button></li>
+            <li data-tags="hill"><button class="task" type="button" aria-pressed="false" data-id="sceplenie" data-min="420" data-price="9500"><span class="task__n"><b>Замена сцепления</b><small>Если буксует в гору или дёргает на старте</small><em class="slow">срок в смете</em></span><span class="task__t">7 ч</span><span class="task__p">от 9 500 ₽</span><span class="task__c" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="plus" d="M12 5v14M5 12h14"/><path class="ok" d="M5 12.500l4.500 4.500L19 7.500"/></svg></span></button></li>
+          </ul>
+          <div class="price__notes">
+            <p>«За ночь» - если машину сдали до 21:00, смету согласовали до 22:00, запчасти есть на складе, а работ вместе не больше чем на 7 ч.</p>
+            <p>Запчасти - отдельной строкой в смете. Если чините у нас, стоимость диагностики вычитаем.</p>
+            <p>Чиним обычные машины: Lada, Kia, Hyundai, Toyota, Volkswagen, Haval, Chery.</p>
+            <p>Не нашли свою работу? <a href="#zapis">Напишите её в заявке</a>, назовём цену по телефону.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. НОЧЬ ПО ЧАСАМ -->
+    <section class="scene scene--night" id="noch">
+      <div class="scene__bg n" aria-hidden="true"><img class="shot on" src="media/st1.webp" width="1920" height="1072" alt="" loading="lazy" decoding="async"><img class="shot" src="media/st2.webp" width="1920" height="1072" alt="" loading="lazy" decoding="async"><img class="shot" src="media/st3.webp" width="1920" height="1072" alt="" loading="lazy" decoding="async"><img class="shot" src="media/st4.webp" width="1920" height="1072" alt="" loading="lazy" decoding="async"><img class="shot" src="media/st5.webp" width="1920" height="1072" alt="" loading="lazy" decoding="async"></div>
+      <div class="wrap night">
+        <div class="night__l">
+          <h2 class="rv">Вечером ключи у нас, утром у вас</h2>
+          <p class="lead rv">От вас нужно привезти машину и ответить на смету. Ниже пример сентябрьской ночи для работ с отметкой «за ночь».</p>
+          <div class="clock" aria-hidden="true"><span data-clock>18:30</span><svg viewBox="0 0 320 120"><path class="hz" d="M0 60H320"/><path class="arc" d="M10 22C80 60 100 108 160 108S240 60 310 22"/><circle data-dot cx="10" cy="22" r="11"/></svg></div>
+        </div>
+        <ol class="steps">
+          <li class="step panel"><time>18:30</time><h3>Вы отдаёте ключи</h3><p>Солнце садится. Фотографируем кузов и пробег, записываем жалобу вашими словами.</p><img class="step__img" src="media/st1.webp" width="1920" height="1072" alt="Машина на набережной на закате" loading="lazy" decoding="async"></li>
+          <li class="step panel"><time>19:10</time><h3>Мастер ищет причину</h3><p>Поднимаем капот и машину, меряем износ и снимаем на фото то, что нашли.</p><img class="step__img" src="media/st2.webp" width="1920" height="1072" alt="Седан с открытым капотом в боксе" loading="lazy" decoding="async"></li>
+          <li class="step panel"><time>20:00</time><h3>Смета у вас в телефоне</h3><p>Работы, запчасти, сумма и срок. Ждём «да» до 22:00.</p><img class="step__img" src="media/st3.webp" width="1920" height="1072" alt="Ночной город у моря" loading="lazy" decoding="async"></li>
+          <li class="step panel"><time>22:00</time><h3>Город гуляет, цех работает</h3><p>Делаем то, что вы согласовали. Фото с поста увидите, когда проснётесь.</p><img class="step__img" src="media/st4.webp" width="1920" height="1072" alt="Мастер с лампой под машиной на подъёмнике" loading="lazy" decoding="async"></li>
+          <li class="step panel"><time>8:00</time><h3>Ключи снова у вас</h3><p>Работу проверили по списку из сметы. Показываем снятые детали, отдаём чек и гарантию.</p><img class="step__img" src="media/st5.webp" width="1920" height="1072" alt="Машина едет по дороге у моря на рассвете" loading="lazy" decoding="async"></li>
+          <li class="steps__end panel"><p>Не ответили до 22:00? Машина просто ночует у нас, утром созвонимся и решим.</p><a class="btn" href="#zapis">Записаться на диагностику</a></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. ГАРАЖ -->
+    <section class="scene scene--bay" id="garazh">
+      <div class="scene__bg n" aria-hidden="true"><div class="frame"><img class="far" src="media/st4.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></div></div>
+      <div class="wrap">
+        <h2 class="rv">Что изнашивают жара и серпантин</h2>
+        <p class="lead rv">Пять мест, которые в Сочи стоит проверять чаще. Нажмите на точку.</p>
+        <div class="bay">
+          <div class="bay__pic n rv"><img src="media/f6.webp" width="1920" height="1072" alt="Синий седан в тёмном боксе, вид сбоку" loading="lazy" decoding="async"><i class="sweep" aria-hidden="true"></i>
+            <button class="dot d0 on" type="button" aria-pressed="true" data-point="0" aria-label="Тормоза"><i></i></button><button class="dot d1" type="button" aria-pressed="false" data-point="1" aria-label="Кондиционер"><i></i></button><button class="dot d2" type="button" aria-pressed="false" data-point="2" aria-label="Подвеска"><i></i></button><button class="dot d3" type="button" aria-pressed="false" data-point="3" aria-label="Мотор и охлаждение"><i></i></button><button class="dot d4" type="button" aria-pressed="false" data-point="4" aria-label="Колёса и руль"><i></i></button>
+          </div>
+          <div class="bay__side">
+            <div class="bay__tabs" role="group" aria-label="Места проверки"><button class="chip" type="button" data-point="0" aria-pressed="true">Тормоза</button><button class="chip" type="button" data-point="1" aria-pressed="false">Кондиционер</button><button class="chip" type="button" data-point="2" aria-pressed="false">Подвеска</button><button class="chip" type="button" data-point="3" aria-pressed="false">Мотор и охлаждение</button><button class="chip" type="button" data-point="4" aria-pressed="false">Колёса и руль</button></div>
+            <div class="panel bay__out" aria-live="polite"><div class="pt on" data-p="0"><h3>Тормоза</h3><p>На спуске с Красной Поляны тормоза греются. Тонкая колодка стирается до металла и портит диск.</p><p class="pt__m">Толщина колодки</p><div class="bar was"><i style="--v:0.22"></i><b>было 3 мм</b></div><div class="bar now"><i style="--v:0.88"></i><b>стало 12 мм</b></div><button class="btn-2" type="button" data-add="kolodki" data-toggle>Добавить в запись</button></div><div class="pt" data-p="1"><h3>Кондиционер</h3><p>Летом работает каждый день, и даже маленькую утечку вы почувствуете к июлю.</p><p class="pt__m">Воздух из дефлектора</p><div class="bar was"><i style="--v:0.85"></i><b>было 18 °C</b></div><div class="bar now"><i style="--v:0.33"></i><b>стало 7 °C</b></div><button class="btn-2" type="button" data-add="kond" data-toggle>Добавить в запись</button></div><div class="pt" data-p="2"><h3>Подвеска</h3><p>Повороты и ямы добивают амортизаторы. Машина клюёт носом и хуже держит дорогу.</p><p class="pt__m">Сколько раз качнётся кузов после толчка</p><div class="bar was"><i style="--v:0.88"></i><b>было 4 раза</b></div><div class="bar now"><i style="--v:0.22"></i><b>стало 1 раз</b></div><button class="btn-2" type="button" data-add="amort" data-toggle>Добавить в запись</button></div><div class="pt" data-p="3"><h3>Мотор и охлаждение</h3><p>Пробка, жара, подъём. Слабый вентилятор выдаёт себя именно тут.</p><p class="pt__m">Температура антифриза по сканеру</p><div class="bar was"><i style="--v:0.92"></i><b>было 108 °C</b></div><div class="bar now"><i style="--v:0.7"></i><b>стало 92 °C</b></div><button class="btn-2" type="button" data-add="diag" data-toggle>Добавить диагностику</button></div><div class="pt" data-p="4"><h3>Колёса и руль</h3><p>После ямы руль стоит криво, а резина стирается с одного края.</p><p class="pt__m">Поворот руля на прямой дороге</p><div class="bar was"><i style="--v:0.7"></i><b>было 6°</b></div><div class="bar now"><i style="--v:0.04"></i><b>стало 0°</b></div><button class="btn-2" type="button" data-add="razval" data-toggle>Добавить в запись</button></div></div>
+            <p class="note">Пример замера: было, стало после ремонта. Цифры для примера, норма зависит от машины.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ВЫПОЛНЕНО -->
+    <section class="scene scene--works" id="otzyvy">
+      <div class="scene__bg n" aria-hidden="true"><div class="frame"><img class="far" src="media/f7.webp" width="1920" height="1072" alt="" loading="lazy" decoding="async"></div></div>
+      <div class="wrap">
+        <h2 class="rv">Выполнено: четыре машины, четыре чека</h2>
+        <p class="lead rv">Это образцы: так будут выглядеть настоящие работы и отзывы. Истории выдуманы для демо.</p>
+      </div>
+      <div class="belt" tabindex="0" role="region" aria-label="Выполненные работы, лента листается">
+        <ul class="belt__in">
+          <li class="work">
+            <div class="work__pic"><img src="media/w1.webp" width="960" height="720" alt="Колесо седана в боксе, розовый свет" loading="lazy" decoding="async"><span class="tag">Образец</span><span class="stamp">Выполнено за ночь</span></div>
+            <div class="work__body"><h3>Мягкая педаль после спуска с Красной Поляны</h3><p class="work__car">Седан, пробег 96 000 км</p><ul><li>Передние диски и колодки, тормозная жидкость с прокачкой</li><li>Колодка 2 мм - стала 12 мм</li><li>Сдали в 18:40, забрали в 8:05</li></ul><p class="work__sum">Смета 14 400 ₽, в чеке 14 400 ₽<small>Работа 5 000 ₽, запчасти 9 400 ₽, диагностику вычли</small></p><blockquote>«Педаль проваливалась, машину вёз эвакуатор. В восемь прислали смету и фото дисков. Утром забрал, сумма та же.»<cite>Владелец седана, Адлер</cite></blockquote></div>
+          </li>
+          <li class="work">
+            <div class="work__pic"><img src="media/w2.webp" width="960" height="720" alt="Седан с открытым капотом в боксе" loading="lazy" decoding="async"><span class="tag">Образец</span><span class="stamp">Выполнено за ночь</span></div>
+            <div class="work__body"><h3>На светофоре дует тёплым</h3><p class="work__car">Седан, пробег 61 000 км</p><ul><li>Нашли утечку, заменили кольцо на трубке, заправили систему</li><li>Воздух 18 °C - стал 7 °C</li><li>Сдали в 20:10, забрали в 8:30</li></ul><p class="work__sum">Смета 4 900 ₽, в чеке 4 900 ₽<small>Работа 3 500 ₽, кольцо и фреон 1 400 ₽</small></p><blockquote>«Думала, просто дозаправят. Нашли, где травит, старое кольцо отдали в пакетике. Третью неделю холодит.»<cite>Владелица седана, Сочи</cite></blockquote></div>
+          </li>
+          <li class="work">
+            <div class="work__pic"><img src="media/w3.webp" width="960" height="720" alt="Машина на подъёмнике" loading="lazy" decoding="async"><span class="tag">Образец</span><span class="stamp">Выполнено за 2 дня, как в смете</span></div>
+            <div class="work__body"><h3>Сцепление буксует в гору</h3><p class="work__car">Седан, пробег 134 000 км</p><ul><li>Замена сцепления, комплект ждали от поставщика</li><li>Обещали в среду до 18:00, отдали в 17:30</li></ul><p class="work__sum">Смета 23 700 ₽, в чеке 23 700 ₽<small>Работа 9 500 ₽, комплект 14 200 ₽</small></p><blockquote>«Сразу сказали, что за ночь не успеют, ждут комплект. Взял на два дня другую машину. Позвонили в среду в полшестого.»<cite>Водитель такси, Адлер</cite></blockquote></div>
+          </li>
+          <li class="work">
+            <div class="work__pic"><img src="media/w4.webp" width="960" height="720" alt="Седан едет по дороге у моря на рассвете" loading="lazy" decoding="async"><span class="tag">Образец</span><span class="stamp">Выполнено за ночь</span></div>
+            <div class="work__body"><h3>Шумит ролик, завтра 1 500 км домой</h3><p class="work__car">Седан, пробег 118 000 км</p><ul><li>Ремень ГРМ с роликами, масло и фильтр. Свечи владелец вычеркнул</li><li>Сдали в 18:00, забрали в 8:00</li></ul><p class="work__sum">Смета 23 100 ₽, без свечей в чеке 21 300 ₽<small>Работа 9 500 ₽, запчасти 11 800 ₽</small></p><blockquote>«Свечи вычеркнул, никто не уговаривал. Ремень показали, он правда был в трещинах. Доехали.»<cite>Гость Сочи</cite></blockquote></div>
+          </li>
+          <li class="work" aria-hidden="true">
+            <div class="work__pic"><img src="media/w1.webp" width="960" height="720" alt="" loading="lazy" decoding="async"><span class="tag">Образец</span><span class="stamp">Выполнено за ночь</span></div>
+            <div class="work__body"><h3>Мягкая педаль после спуска с Красной Поляны</h3><p class="work__car">Седан, пробег 96 000 км</p><ul><li>Передние диски и колодки, тормозная жидкость с прокачкой</li><li>Колодка 2 мм - стала 12 мм</li><li>Сдали в 18:40, забрали в 8:05</li></ul><p class="work__sum">Смета 14 400 ₽, в чеке 14 400 ₽<small>Работа 5 000 ₽, запчасти 9 400 ₽, диагностику вычли</small></p><blockquote>«Педаль проваливалась, машину вёз эвакуатор. В восемь прислали смету и фото дисков. Утром забрал, сумма та же.»<cite>Владелец седана, Адлер</cite></blockquote></div>
+          </li>
+          <li class="work" aria-hidden="true">
+            <div class="work__pic"><img src="media/w2.webp" width="960" height="720" alt="" loading="lazy" decoding="async"><span class="tag">Образец</span><span class="stamp">Выполнено за ночь</span></div>
+            <div class="work__body"><h3>На светофоре дует тёплым</h3><p class="work__car">Седан, пробег 61 000 км</p><ul><li>Нашли утечку, заменили кольцо на трубке, заправили систему</li><li>Воздух 18 °C - стал 7 °C</li><li>Сдали в 20:10, забрали в 8:30</li></ul><p class="work__sum">Смета 4 900 ₽, в чеке 4 900 ₽<small>Работа 3 500 ₽, кольцо и фреон 1 400 ₽</small></p><blockquote>«Думала, просто дозаправят. Нашли, где травит, старое кольцо отдали в пакетике. Третью неделю холодит.»<cite>Владелица седана, Сочи</cite></blockquote></div>
+          </li>
+          <li class="work" aria-hidden="true">
+            <div class="work__pic"><img src="media/w3.webp" width="960" height="720" alt="" loading="lazy" decoding="async"><span class="tag">Образец</span><span class="stamp">Выполнено за 2 дня, как в смете</span></div>
+            <div class="work__body"><h3>Сцепление буксует в гору</h3><p class="work__car">Седан, пробег 134 000 км</p><ul><li>Замена сцепления, комплект ждали от поставщика</li><li>Обещали в среду до 18:00, отдали в 17:30</li></ul><p class="work__sum">Смета 23 700 ₽, в чеке 23 700 ₽<small>Работа 9 500 ₽, комплект 14 200 ₽</small></p><blockquote>«Сразу сказали, что за ночь не успеют, ждут комплект. Взял на два дня другую машину. Позвонили в среду в полшестого.»<cite>Водитель такси, Адлер</cite></blockquote></div>
+          </li>
+          <li class="work" aria-hidden="true">
+            <div class="work__pic"><img src="media/w4.webp" width="960" height="720" alt="" loading="lazy" decoding="async"><span class="tag">Образец</span><span class="stamp">Выполнено за ночь</span></div>
+            <div class="work__body"><h3>Шумит ролик, завтра 1 500 км домой</h3><p class="work__car">Седан, пробег 118 000 км</p><ul><li>Ремень ГРМ с роликами, масло и фильтр. Свечи владелец вычеркнул</li><li>Сдали в 18:00, забрали в 8:00</li></ul><p class="work__sum">Смета 23 100 ₽, без свечей в чеке 21 300 ₽<small>Работа 9 500 ₽, запчасти 11 800 ₽</small></p><blockquote>«Свечи вычеркнул, никто не уговаривал. Ремень показали, он правда был в трещинах. Доехали.»<cite>Гость Сочи</cite></blockquote></div>
+          </li>
+        </ul>
+      </div>
+      <div class="wrap"><p class="note">Оценка с Яндекс Карт появится здесь. Картинки созданы нейросетью, это не машины из историй.</p></div>
+    </section>
+
+    <!-- 7. ПРАВИЛА И СМЕТА -->
+    <section class="scene scene--rules" id="pravila">
+      <div class="scene__bg n dim" aria-hidden="true"><div class="frame"><img class="far" src="media/f3.webp" width="1920" height="1072" alt="" loading="lazy" decoding="async"></div></div>
+      <div class="wrap rules">
+        <div>
+          <h2 class="rv">Без вашего «да» сумма не растёт</h2>
+          <p class="lead rv">Пять правил. Они же записаны в заказ-наряде, который вы подписываете.</p>
+          <ol class="rules__l">
+            <li class="rv"><p><b>Сумма в смете не меняется.</b> Нашли новое - присылаем фото и цену. Отказались - делаем только согласованное.</p></li>
+            <li class="rv"><p><b>Любую строку можно вычеркнуть.</b> Если без неё ехать опасно, скажем прямо и запишем это в заказ-наряд.</p></li>
+            <li class="rv"><p><b>Снятые детали отдаём.</b> Если деталь уходит по гарантии или в обмен, предупредим в смете.</p></li>
+            <li class="rv"><p><b>Гарантия на работу - 12 месяцев или 20 000 км</b>, смотря что раньше. На запчасти - срок производителя, он указан в смете.</p></li>
+            <li class="rv"><p><b>Опоздали по своей вине - оплатим такси до работы.</b> По чеку, до 1 000 ₽ за утро.</p><small>Правило действует, если машину сдали до 21:00, все работы были с отметкой «за ночь» и вместе заняли не больше 7 ч, запчасти лежали на складе, а смету вы согласовали до 22:00 и потом не меняли.</small></li>
+          </ol>
+        </div>
+        <div class="est" data-est>
+          <span class="tag">Пример</span>
+          <h3>Седан, 2018 год</h3><p>Жалоба: скрипят тормоза</p>
+          <table><tbody><tr class="muted"><td>Диагностика подвески и тормозов</td><td>900 ₽, вычли</td></tr><tr><td>Передние колодки, работа</td><td>1 800 ₽</td></tr><tr><td>Колодки, комплект</td><td>3 200 ₽</td></tr><tr><td>Тормозная жидкость с прокачкой, работа</td><td>1 500 ₽</td></tr><tr><td>Тормозная жидкость, 1 л</td><td>700 ₽</td></tr><tr class="off"><td><s>Салонный фильтр с заменой</s></td><td><s>900 ₽</s>, вычеркнул клиент</td></tr></tbody><tfoot><tr><td>Итого</td><td>7 200 ₽</td></tr></tfoot></table>
+          <dl><div><dt>Запчасти</dt><dd>на складе</dd></div><div><dt>Готово</dt><dd>к 8:00</dd></div><div><dt>Гарантия на работу</dt><dd>12 месяцев или 20 000 км</dd></div></dl>
+          <div class="row"><button class="btn" type="button" data-yes>Да, делайте</button><button class="btn-2" type="button" data-ask>Есть вопрос</button></div>
+          <p class="est__msg" role="status"></p>
+          <span class="est__stamp" aria-hidden="true">Подтверждено</span>
+          <small>Это пример, кнопки ничего не отправляют.</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. ВОПРОСЫ -->
+    <section class="scene scene--faq" id="voprosy">
+      <div class="scene__bg n dim" aria-hidden="true"><div class="frame"><img class="far" src="media/f7.webp" width="1920" height="1072" alt="" loading="lazy" decoding="async"></div></div>
+      <div class="wrap">
+        <h2 class="rv">О чём спрашивают до записи</h2>
+        <div class="chat panel">
+          <div class="chat__h"><svg class="mark" viewBox="0 0 94 100" aria-hidden="true"><circle cx="47" cy="66" r="21" fill="#FFA04D"/><path fill="currentColor" d="M0 0H94V100H70V21H24V100H0Z"/></svg><div><b>Мастер-приёмщик</b><small>Отвечаем с 8:00 до 21:00, по смете - до 22:00</small></div></div>
+          <details class="qa rv"><summary><span class="sr">Вы: </span>Ночью дороже?</summary><div class="ans"><span class="sr">Мастер: </span>Нет, цена та же, что днём. Платите за работу и запчасти по смете, доплаты за ночную смену нет.</div></details>
+          <details class="qa rv"><summary><span class="sr">Вы: </span>Где ночью стоит машина и кто за неё отвечает?</summary><div class="ans"><span class="sr">Мастер: </span>В закрытом боксе под камерами. На приёмке фотографируем кузов и пробег, подписываем акт. Дальше отвечаем мы.</div></details>
+          <details class="qa rv"><summary><span class="sr">Вы: </span>А если ночью найдёте что-то ещё?</summary><div class="ans"><span class="sr">Мастер: </span>Пришлём фото и цену. Без ответа лишнего не делаем. Если без этой работы ехать опасно, утром скажем прямо.</div></details>
+          <details class="qa rv"><summary><span class="sr">Вы: </span>Можно со своими запчастями?</summary><div class="ans"><span class="sr">Мастер: </span>Можно, привозите вместе с машиной. На работу гарантия наша, на вашу деталь - от магазина, где её купили.</div></details>
+          <details class="qa rv"><summary><span class="sr">Вы: </span>Я в Сочи проездом. Успеете до отъезда?</summary><div class="ans"><span class="sr">Мастер: </span>Да, если работа с отметкой «за ночь», деталь есть на складе, машину сдали до 21:00, а смету согласовали до 22:00. Отдадим с 8:00. Позвоните до выезда, проверим наличие.</div></details>
+          <details class="qa rv"><summary><span class="sr">Вы: </span>Как платить и какие документы дадите?</summary><div class="ans"><span class="sr">Мастер: </span>Картой, наличными или по QR-коду, после приёмки. Дадим чек, заказ-наряд и гарантию. Для фирм - счёт.</div></details>
+        </div>
+        <div class="row faq__more"><b>Другой вопрос?</b><a class="btn-2" data-phone-link href="tel:+79000000000">Позвонить</a><a class="btn-2" data-max href="#kontakty">Написать в MAX</a></div>
+      </div>
+    </section>
+
+    <!-- 9. ЗАПИСЬ -->
+    <section class="scene scene--form" id="zapis">
+      <div class="scene__bg d" aria-hidden="true"><div class="frame"><img class="far" src="media/f8.webp" width="1920" height="1072" alt="" loading="lazy" decoding="async"><i class="sunrise"></i><i class="pass"></i></div></div>
+      <div class="wrap">
+        <div class="formbox panel">
+          <form id="form" method="post" novalidate>
+            <h2 data-form-title>Запишитесь на сегодняшний вечер</h2>
+            <p>Нужен только телефон. Перезвоним, уточним поломку и назовём время.</p>
+            <div class="cart"><b>Что делаем</b><p data-cart-sym hidden></p><ul data-cart><li>Диагностика. <a href="#tseny">Работы можно отметить в ценах</a></li></ul><p data-cart-sum hidden></p></div>
+            <div class="f"><label for="phone">Телефон</label><input id="phone" name="phone" maxlength="24" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" aria-describedby="phone-e" required><p class="err" id="phone-e"></p></div>
+            <div class="f2">
+              <div class="f"><label for="name">Как к вам обращаться <small>(необязательно)</small></label><input id="name" name="name" maxlength="60" autocomplete="given-name" placeholder="Имя"></div>
+              <div class="f"><label for="car">Машина и что случилось <small>(необязательно)</small></label><input id="car" name="car" maxlength="200" placeholder="Solaris 2016, стучит справа"></div>
+            </div>
+            <div class="f2">
+              <fieldset><legend>Когда удобно</legend><label><input type="radio" name="when" value="Сегодня вечером" checked><span>Сегодня вечером</span></label><label><input type="radio" name="when" value="Завтра"><span>Завтра</span></label><label><input type="radio" name="when" value="Другой день"><span>Другой день</span></label></fieldset>
+              <fieldset data-via><legend>Как ответить</legend><label><input type="radio" name="via" value="Звонок" checked><span>Звонок</span></label><label><input type="radio" name="via" value="MAX"><span>MAX</span></label><label><input type="radio" name="via" value="Telegram"><span>Telegram</span></label></fieldset>
+            </div>
+            <label class="agree"><input type="checkbox" id="agree" aria-describedby="agree-e"><span>Даю <a href="soglasie.html" target="_blank" rel="noopener">согласие</a> на обработку персональных данных. <a href="privacy.html" target="_blank" rel="noopener">Политика</a> обработки</span></label><p class="err" id="agree-e"></p>
+            <p class="err err--sum" data-err role="alert"></p>
+            <p class="nojs">Форма не загрузилась. Запишитесь по телефону: <a href="tel:+79000000000" data-phone>+7 (900) 000-00-00</a></p>
+            <button class="btn btn--w" type="submit" data-submit disabled>Записаться на диагностику</button>
+            <small>Запись можно отменить звонком. Цену ремонта увидите в смете до начала работ.</small>
+          </form>
+          <div class="done" data-done hidden tabindex="-1">
+            <h2>Задание принято</h2>
+            <p data-done-demo>Демо: заявка никуда не отправлена. На настоящем сайте вы увидите то, что ниже.</p>
+            <p data-done-works></p>
+            <h3>Что будет дальше</h3>
+            <ol><li data-d1></li><li data-d2></li><li><b>Вечером пришлём смету.</b> Начнём после вашего «да».</li><li data-d4><b>Забирайте с 8:00</b>, если все работы с отметкой «за ночь» и запчасти на складе. Иначе срок будет в смете.</li></ol>
+            <div class="row"><a class="btn" data-route href="https://yandex.ru/maps/?text=%D0%90%D0%B4%D0%BB%D0%B5%D1%80%2C%20%D0%A1%D0%BE%D1%87%D0%B8" target="_blank" rel="noopener">Построить маршрут</a><a class="btn-2" data-phone-link href="tel:+79000000000">Позвонить, если срочно</a></div>
+            <button class="link" type="button" data-edit>Изменить заявку</button>
+          </div>
+          <i class="roll" aria-hidden="true"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. КОНТАКТЫ -->
+    <section class="scene scene--map" id="kontakty">
+      <div class="scene__bg d" aria-hidden="true"><div class="frame"><img class="far" src="media/f8.webp" width="1920" height="1072" alt="" loading="lazy" decoding="async"></div></div>
+      <div class="wrap map">
+        <div>
+          <h2 class="rv">Дорога до сервиса</h2>
+          <p class="lead rv">Выберите, откуда едете. Время примерное, без пробок.</p>
+          <div class="chips" role="group" aria-label="Откуда едете"><button type="button" class="chip" data-go="air" aria-pressed="true">Аэропорт - 12 мин</button><button type="button" class="chip" data-go="rail" aria-pressed="false">Вокзал Адлера - 8 мин</button><button type="button" class="chip" data-go="sirius" aria-pressed="false">Сириус - 15 мин</button><button type="button" class="chip" data-go="gora" aria-pressed="false">Красная Поляна - 45 мин</button></div>
+          <div class="radar panel rv">
+            <svg viewBox="0 0 640 480" role="img" aria-label="Условная схема: сервис в Адлере, дороги от аэропорта, вокзала, Сириуса и Красной Поляны">
+              <defs><radialGradient id="sw"><stop offset="0" stop-color="#1FD1C1" stop-opacity=".5"/><stop offset="1" stop-color="#1FD1C1" stop-opacity="0"/></radialGradient></defs>
+              <rect width="640" height="480" fill="#341A55"/>
+              <path fill="#24123F" d="M0 150C70 190 110 230 170 262S270 318 330 340 450 372 500 410 560 450 580 480H0Z"/>
+              <g fill="none" stroke="#F76C9B" stroke-opacity=".22" stroke-width="2"><path d="M0 190C70 230 110 268 165 298S262 352 322 374 436 404 486 442 520 462 535 480"/><path d="M0 236C60 270 105 306 156 334S250 386 310 408 400 436 440 480"/><path d="M0 290C60 318 100 352 150 378S230 420 280 440 330 462 350 480"/></g>
+              <g fill="none" stroke="#5B2A7A" stroke-width="10" stroke-linecap="round"><path d="M0 118C80 158 130 206 196 236S310 286 372 306 520 350 600 430"/><path d="M300 278C340 220 360 160 420 110S540 50 640 20"/><path d="M420 110C470 160 520 200 640 220"/></g>
+              <g fill="none" stroke="#CDB6DD" stroke-width="2.500"><path d="M0 118C80 158 130 206 196 236S310 286 372 306 520 350 600 430"/><path d="M300 278C340 220 360 160 420 110S540 50 640 20"/><path d="M420 110C470 160 520 200 640 220"/></g>
+              <path fill="none" stroke="#CDB6DD" stroke-opacity=".5" stroke-width="3" stroke-dasharray="10 8" d="M0 136C80 176 126 222 190 252S306 304 366 324 510 368 586 446"/>
+              <g fill="none" stroke="#FFA04D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path class="rt on" data-rt="air" pathLength="1" d="M420 110C360 160 340 220 300 278"/><path class="rt" data-rt="rail" pathLength="1" d="M196 236C230 250 266 268 300 278"/><path class="rt" data-rt="sirius" pathLength="1" d="M560 388C500 342 420 322 372 306S330 290 300 278"/><path class="rt" data-rt="gora" pathLength="1" d="M622 24C540 48 480 60 420 110S340 220 300 278"/></g>
+              <g class="pins"><circle cx="420" cy="110" r="7"/><text x="436" y="134">Аэропорт</text><circle cx="196" cy="236" r="7"/><text x="112" y="218">Вокзал Адлера</text><circle cx="560" cy="388" r="7"/><text x="500" y="376" text-anchor="end">Сириус</text><circle cx="622" cy="24" r="7"/><text x="606" y="62" text-anchor="end">Красная Поляна</text><text class="sea" x="70" y="430">Чёрное море</text></g>
+              <g transform="translate(300 278)"><g class="sweeper"><path fill="url(#sw)" d="M0 0L150 -20A151 151 0 0 1 116 98Z"/></g><circle class="ping" r="16"/><rect x="-18" y="-18" width="36" height="36" rx="9" fill="#1FD1C1"/><path fill="#1C0D30" transform="translate(-9.400 -10) scale(.2)" d="M0 0H94V100H70V21H24V100H0Z"/></g>
+            </svg>
+          </div>
+          <p class="note">Схема условная: у демо-сервиса нет настоящего адреса.</p>
+        </div>
+        <div class="addr panel rv">
+          <dl>
+            <dt>Адрес</dt><dd>Сочи, Адлерский район. Точный адрес появится у настоящего сервиса</dd>
+            <dt>Приём машин</dt><dd>Каждый день, 8:00-21:00</dd>
+            <dt>Ночная смена</dt><dd>22:00-5:00</dd>
+            <dt>Выдача</dt><dd>С 8:00</dd>
+            <dt>Телефон</dt><dd><a class="tel" data-phone href="tel:+79000000000">+7 (900) 000-00-00</a></dd>
+            <dt data-msg>Написать</dt><dd data-msg><a data-max href="#kontakty">MAX</a> <a data-tg href="#kontakty">Telegram</a></dd>
+            <dt>Парковка</dt><dd>Места перед боксами</dd>
+          </dl>
+          <a class="btn btn--w" data-route href="https://yandex.ru/maps/?text=%D0%90%D0%B4%D0%BB%D0%B5%D1%80%2C%20%D0%A1%D0%BE%D1%87%D0%B8" target="_blank" rel="noopener">Построить маршрут</a>
+          <small>Откроется в Яндекс Картах</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot__t"><p class="foot__b"><svg class="mark" viewBox="0 0 94 100" aria-hidden="true"><circle cx="47" cy="66" r="21" fill="#FFA04D"/><path fill="currentColor" d="M0 0H94V100H70V21H24V100H0Z"/></svg><span>Автосервис «Побережье», Адлер. Ремонт легковых машин днём и ночью.</span></p><a class="btn" href="#zapis">Записаться на диагностику</a></div>
+      <nav aria-label="Разделы внизу"><a href="#tseny">Цены</a><a href="#noch">Как работаем</a><a href="#otzyvy">Отзывы</a><a href="#voprosy">Вопросы</a><a href="#kontakty">Контакты</a><a href="privacy.html">Политика обработки данных</a><a href="soglasie.html">Согласие на обработку данных</a></nav>
+      <p>Цены «от» - за работу без запчастей. Точную сумму пишем в смете. Картинки созданы нейросетью: таких машин и цеха на самом деле нет. Реквизиты появятся у настоящего сервиса. Демо-сайт: сервис, цены, отзывы и условия выдуманы. 2026</p>
+    </div>
+  </footer>
+
+  <div class="dock" data-dock>
+    <div class="dock__i" data-dock-info hidden><b data-dock-sum></b><small data-dock-note>Запчасти посчитаем в смете</small><button class="link" type="button" data-clear>Убрать всё</button></div>
+    <a class="btn btn--s" data-dock-btn href="#zapis">Записаться на диагностику</a>
+    <a class="call call--d" data-phone-link href="tel:+79000000000" aria-label="Позвонить"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2.8l3 .4 1.5 4.6-2 1.9a13 13 0 0 0 5.2 5.2l1.9-2 4.6 1.5.4 3c.1 1.4-1 2.6-2.4 2.6C10.700 20 4 13.300 4 5.200c0-1.400 1.200-2.500 2.600-2.400z"/></svg></a>
+  </div>
+  <span class="sr" aria-live="polite" data-live></span>
+  <script src="config.js"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
